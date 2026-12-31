@@ -1,0 +1,6 @@
+version: 1
+extends:
+  - fleetlint:minimal
+facts:
+  tier: 3 # the organisation profile: one page, nothing to build or test
+  visibility: public
